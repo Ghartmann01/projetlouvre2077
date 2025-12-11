@@ -1,0 +1,76 @@
+# ============================================
+# IGNORE POUR PROJET PYTHON + ARDUINO + TTS
+# ============================================
+
+# ----- API KEYS -----
+config.py
+
+# ----- PYTHON -----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.log
+
+# virtual env
+venv/
+env/
+ENV/
+.venv/
+.python-version
+
+# fichiers cache / build Python
+build/
+dist/
+*.egg-info/
+*.egg
+
+# ----- AUDIO / TTS -----
+*.mp3
+*.wav
+*.flac
+*.ogg
+
+# ----- ARDUINO -----
+*.elf
+*.hex
+
+# Fichiers de build générés par Arduino IDE
+*.obj
+*.o
+*.d
+*.lst
+*.eep
+*.map
+*.sym
+
+# ----- VS CODE -----
+.vscode/
+*.code-workspace
+
+# ----- WINDOWS / ONEDRIVE TEMP -----
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.tmp
+
+# ----- AUTRES -----
+# fichiers générés, non pertinents
+*.bak
+*.tmp
+*.old
+
+# Dossier de test ou brouillons
+test/
+tests/
+temp/
+tmp/
+
+# Notebooks
+*.ipynb_checkpoints/
+
+# ----- PROJET SPECIFIQUE -----
+# fichiers audio générés par ton tts.py
+voice.mp3
+tts_output/
